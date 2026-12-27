@@ -39,6 +39,15 @@ ZYVORYN Technologies helps turn ideas and business needs into practical digital 
 | **APIs & Integrations** | Backend APIs, system integrations, and third-party services |
 | **Maintenance & Support** | Updates, troubleshooting, optimization, and ongoing technical support |
 
+## Featured Project
+
+### Official Company Website
+
+Explore the official ZYVORYN Technologies website.
+
+- **Live website:** https://zyvoryn-technologies.vercel.app/
+- **Source repository:** https://github.com/zyvoryn-technologies/website (private)
+
 ## How We Work
 
 1. **Understand** — Learn the business goal, users, and constraints.
