@@ -1,47 +1,66 @@
 # ZYVORYN Technologies
-### Beyond Code. Building Possibilities.
 
-We build digital experiences, reliable software, and technology solutions that help businesses move forward.
+<p align="center">
+  <strong>Beyond Code. Building Possibilities.</strong><br/>
+  Building thoughtful digital products and dependable technology solutions for modern businesses.
+</p>
 
-🌐 **Website:** https://zyvoryn-technologies.vercel.app/  
-📩 **Email:** zyvoryn.technologies@gmail.com
+<p align="center">
+  <a href="https://zyvoryn-technologies.vercel.app/">Website</a> ·
+  <a href="mailto:zyvoryn.technologies@gmail.com">Contact</a> ·
+  <a href="https://github.com/zyvoryn-technologies">GitHub</a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Focus-Digital%20Solutions-2563eb?style=for-the-badge" alt="Digital solutions"/>
+  <img src="https://img.shields.io/badge/Approach-Quality%20%26%20Reliability-0f766e?style=for-the-badge" alt="Quality and reliability"/>
+  <img src="https://img.shields.io/badge/Partner-Technology%20%26%20Innovation-7c3aed?style=for-the-badge" alt="Technology and innovation"/>
+</p>
 
 ---
 
-## What We Do
+## Who We Are
 
-We provide technology services across the digital product lifecycle:
+ZYVORYN Technologies helps turn ideas and business needs into practical digital solutions. We focus on thoughtful engineering, clear user experiences, dependable infrastructure, and long-term maintainability.
 
-- **Web Development** — Modern, responsive websites and web applications.
-- **Mobile App Development** — Android and iOS application development.
-- **Custom Software** — Business tools, dashboards, and workflow systems.
-- **UI/UX Design** — User-focused interfaces and product experiences.
-- **Cloud & DevOps** — Cloud infrastructure, deployment automation, and CI/CD.
-- **IT Infrastructure** — Server setup, administration, monitoring, and maintenance.
-- **Cybersecurity** — Security best practices, assessments, and hardening.
-- **AI & Automation** — AI-powered workflows, integrations, and process automation.
-- **E-commerce Solutions** — Online stores and commerce integrations.
-- **API & Integrations** — Backend services and third-party integrations.
-- **Maintenance & Support** — Ongoing updates, optimization, and technical support.
+## Services
 
-## Our Approach
+| Area | What we can help build |
+| --- | --- |
+| **Web Development** | Responsive websites, web applications, portals, and business platforms |
+| **Mobile Applications** | Android and iOS application development |
+| **Custom Software** | Business systems, dashboards, internal tools, and workflow solutions |
+| **UI/UX Design** | User journeys, wireframes, interface design, and product experiences |
+| **Cloud & DevOps** | Cloud setup, deployments, CI/CD pipelines, and infrastructure automation |
+| **Servers & IT Infrastructure** | Server configuration, administration, monitoring, and maintenance |
+| **Cybersecurity** | Security reviews, hardening, and practical security improvements |
+| **AI & Automation** | AI-enabled features, integrations, and workflow automation |
+| **E-commerce** | Online stores, payment integrations, and commerce experiences |
+| **APIs & Integrations** | Backend APIs, system integrations, and third-party services |
+| **Maintenance & Support** | Updates, troubleshooting, optimization, and ongoing technical support |
 
-- Understand the problem before choosing the technology.
-- Build with maintainability, performance, and security in mind.
-- Keep user experience at the center.
-- Deliver practical solutions that can grow with the business.
+## How We Work
+
+1. **Understand** — Learn the business goal, users, and constraints.
+2. **Plan** — Choose an appropriate architecture and delivery approach.
+3. **Build** — Develop with usability, performance, and security in mind.
+4. **Improve** — Test, refine, and support the solution as it grows.
 
 ## Technology
 
-Our technology choices depend on the needs of each project and may include modern frontend frameworks, backend platforms, databases, cloud services, and development tools.
+We select tools based on the needs of each project. Our work can involve modern frontend and backend frameworks, mobile platforms, databases, cloud infrastructure, APIs, and automation tools.
 
 ## Let's Build Something
 
-Have a project, an idea, or a technology challenge?
+Have an idea, a project, or a technology challenge? Let's talk.
 
-- Visit: https://zyvoryn-technologies.vercel.app/
-- Email: zyvoryn.technologies@gmail.com
+- **Website:** https://zyvoryn-technologies.vercel.app/
+- **Email:** zyvoryn.technologies@gmail.com
+- **GitHub:** https://github.com/zyvoryn-technologies
 
 ---
 
-© ZYVORYN Technologies. All rights reserved.
+<p align="center">
+  <strong>ZYVORYN Technologies</strong><br/>
+  Beyond Code. Building Possibilities.
+</p>
